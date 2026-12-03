@@ -1,0 +1,17 @@
+{
+  "name": "opencode-codex-quota-continue",
+  "version": "0.4.0",
+  "private": true,
+  "description": "OpenCode Codex quota-reset continuation with local session controls",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:installer": "python3 -B -m unittest discover -s tests -p 'test_*.py'",
+    "install:plugin": "python3 -B scripts/install.py",
+    "uninstall:plugin": "python3 -B scripts/uninstall.py",
+    "check:install": "python3 -B scripts/install.py --check",
+    "test:smoke": "python3 -B tests/smoke-test.py",
+    "test:tui": "python3 -B tests/tui-smoke-test.py"
+  }
+}

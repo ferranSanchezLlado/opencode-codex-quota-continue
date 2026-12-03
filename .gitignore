@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+coverage/
+settings.json
+.quota-continue-backups/
